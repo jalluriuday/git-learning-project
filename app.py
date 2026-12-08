@@ -7,4 +7,10 @@ def login(username):
     print("Login successful")
 
 
+def logout(username):
+    print(f"Goodbye, {username}!")
+    print("Logout successful")
+
+
 login("Student")
+logout("Student")
