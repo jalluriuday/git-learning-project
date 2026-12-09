@@ -11,6 +11,10 @@ def logout(username):
     print(f"Goodbye, {username}!")
     print("Logout successful")
 
+def display_course():
+    print("Course: Git and GitHub")
+    print("Institute: The Data School")
 
+display_course()
 login("Student")
 logout("Student")
