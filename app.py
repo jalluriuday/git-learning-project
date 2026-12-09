@@ -14,6 +14,7 @@ def logout(username):
 def display_course():
     print("Course: Git and GitHub")
     print("Institute: The Data School")
+    print("Mode: Practical Training")
 
 display_course()
 login("Student")
