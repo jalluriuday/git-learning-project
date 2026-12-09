@@ -1,5 +1,5 @@
 print("Hello, Git and GitHub!")
-print("Welcome to The Data School")
+print("Welcome to AI and ML Training")
 
 
 def login(username):
